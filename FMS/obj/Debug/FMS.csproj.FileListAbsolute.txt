@@ -1,0 +1,14 @@
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.csproj.AssemblyReference.cache
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.Form1.resources
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.Properties.Resources.resources
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.csproj.GenerateResource.cache
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.csproj.CoreCompileInputs.cache
+C:\Users\carlj\source\repos\FMS\FMS\bin\Debug\FMS.exe.config
+C:\Users\carlj\source\repos\FMS\FMS\bin\Debug\FMS.exe
+C:\Users\carlj\source\repos\FMS\FMS\bin\Debug\FMS.pdb
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.exe
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.pdb
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.Dashboard.resources
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.GateControl.resources
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.Message.resources
+C:\Users\carlj\source\repos\FMS\FMS\obj\Debug\FMS.WaterLevel.resources
